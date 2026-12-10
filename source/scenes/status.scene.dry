@@ -20,7 +20,7 @@ if (Q.economic_growth) {
 
 Resources available: [+ resources +]
 
-[+ ncf_color +] position: [? if spd_toleration : toleration ?][? if spd_in_government : in government - ?][? if spd_toleration == 0 and spd_in_government == 0 and spd_caretaker == 0 : opposition ?][? if spd_caretaker : caretaker government ?]
+[+ldsp_c+] position: [? if spd_toleration : toleration ?][? if spd_in_government : in government - ?][? if spd_toleration == 0 and spd_in_government == 0 and spd_caretaker == 0 : opposition ?][? if spd_caretaker : caretaker government ?]
 [? if in_weimar_coalition and spd_in_government: Weimar Coalition ?][? if in_grand_coalition and spd_in_government: Grand Coalition ?][? if in_popular_front and spd_in_government: Popular Front ?][? if in_left_front and spd_in_government: Left Front ?][? if in_spd_majority and spd_in_government: SPD majority ?][? if in_minority_government and spd_in_government: minority government ?][? if in_emergency_government and spd_in_government: emergency government ?]
 
 [? if spd_in_government and not in_spd_majority and not in_left_front : Coalition dissent: [+ coalition_dissent : coalition_dissent +] ?]
@@ -158,21 +158,23 @@ Q.socialism_disp = Math.round(Q.socialism);
 
 (if the election were to be held now):
 
-SPD: [+ spd_votes +]%
+[+ldsp_c+]: [+ ldsp_votes +]%
 
-[? if sapd_formed: SAPD: [+ sapd_votes +]% ?]
+[+ncf_c+]: [+ ncf_votes +]%
 
-Z + BVP: [+ z_votes +]%
+[+rsvp_c+]: [+ rsvp_votes +]%
 
-KPD: [+ kpd_votes +]%
+[+svp_c+]: [+ svp_votes +]%
 
-[? if not ddp_name: DDP?][? if ddp_name != 0 : [+ ddp_name +]?]: [+ ddp_votes +]%
+[+alp_c+]: [+ alp_votes +]%
 
-DVP: [+ dvp_votes +]%
+[+efp_c+]: [+ efp_votes +]%
 
-DNVP: [+ dnvp_votes +]%
+[+lpp_c+]: [+ lpp_votes +]%
 
-NSDAP: [+ nsdap_votes +]%
+[+npu_c+]: [+ npu_votes +]%
+
+[+vnp_c+]: [+ vnp_votes +]%
 
 Others: [+ other_votes +]%
 
