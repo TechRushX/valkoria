@@ -158,7 +158,7 @@ Q.socialism_disp = Math.round(Q.socialism);
 
 (if the election were to be held now):
 
-<span style="color: #F8DE7E;">**LDSP**</span>: [+ ldsp_votes +]%
+<span style="color: #F4C430;">**LDSP**</span>: [+ ldsp_votes +]%
 
 <span style="color: #880808;">**NCF**</span>: [+ ncf_votes +]%
 
