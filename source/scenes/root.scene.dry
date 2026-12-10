@@ -63,15 +63,15 @@ Q.republicans_resign = 0;
 Q.demlib_resign = 0;
 Q.natpat_resign = 0;
 
-Q.ncf_c = '<strong><span style="color: #700000;">NCF</span>';
-Q.rsvp_c = '<strong><span style="color: #9B2233;">RSVP</span>';
-Q.svp_c = '<strong><span style="color: #c00000;">SVP</span>';
-Q.ldsp_c = '<strong><span style="color: #E4D00A;">LDSP</span>';
-Q.alp_c = '<strong><span style="color: #50C878;">ALP</span>';
-Q.efp_c = '<strong><span style="color: #F4A460;">EFP</span>';
-Q.lpp_c = '<strong><span style="color: #FFCC00;">LPP</span>';
-Q.npu_c = '<strong><span style="color: #BFC8CC;">NPU</span>';
-Q.vnp_c = '<strong><span style="color: #0047AB;">VNP</span>';
+Q.ncf_c = '<strong><span style="color: #700000;">NCF</span></strong>';
+Q.rsvp_c = '<strong><span style="color: #9B2233;">RSVP</span></strong>';
+Q.svp_c = '<strong><span style="color: #c00000;">SVP</span></strong>';
+Q.ldsp_c = '<strong><span style="color: #E4D00A;">LDSP</span></strong>';
+Q.alp_c = '<strong><span style="color: #50C878;">ALP</span></strong>';
+Q.efp_c = '<strong><span style="color: #F4A460;">EFP</span></strong>';
+Q.lpp_c = '<strong><span style="color: #FFCC00;">LPP</span></strong>';
+Q.npu_c = '<strong><span style="color: #BFC8CC;">NPU</span></strong>;
+Q.vnp_c = '<strong><span style="color: #0047AB;">VNP</span>'</strong>;
 
 // crisis_urgency indicates how seriously the SPD is taking the economic crisis - scale from 0 to 10.
 Q.crisis_urgency = 0;
