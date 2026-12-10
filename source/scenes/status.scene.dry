@@ -63,7 +63,7 @@ Next election: [+ next_election_month : month +] [+ next_election_year +]
 
 Inflation: [+ inflation_2 +]%
 
-[? if black_thursday_seen = 1 : Unemployment: [+ unemployed_2 +]% ?]
+Unemployment: [+ unemployed_2 +]%
 
 Economic growth: [+ economic_growth_2 +]%
 
@@ -166,11 +166,11 @@ Q.socialism_disp = Math.round(Q.socialism);
 
 <span style="color: #c00000;">**SVP**</span>: [+ svp_votes +]%
 
-<span style="color: #50C878;">**ALP**</span>: [+ alp_votes +]%
+<span style="color: #228B22;">**ALP**</span>: [+ alp_votes +]%
 
 <span style="color: #F28C28;">**EFP**</span>: [+ efp_votes +]%
 
-<span style="color: #FCF55F;">**LPP**</span>: [+ lpp_votes +]%
+<span style="color: #D3C24D;">**LPP**</span>: [+ lpp_votes +]%
 
 <span style="color: #B2BEB5;">**NPU**</span>: [+ npu_votes +]%
 
