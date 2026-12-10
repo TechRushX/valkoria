@@ -46,32 +46,22 @@ Q.dissent = 0.05;
 Q.dissent_percent = 5;
 
 // factions
-Q.factions = ['progressive', 'republican', 'demlib', 'natpat'];
+Q.factions = ['progressive', 'republican', 'libertarian', 'natpat'];
 // should this be normalized to 100%?
 Q.progressive_strength = 15;
 Q.progressive_dissent = 20;
 Q.republican_strength = 30;
 Q.republican_dissent = 0;
-Q.demlib_strength = 25;
-Q.demlib_dissent = 5;
+Q.libertarian_strength = 25;
+Q.libertarian_dissent = 5;
 Q.natpat_strength = 25;
 Q.natpat_dissent = 5;
 
 // secret events...
 Q.progressives_resign = 0;
 Q.republicans_resign = 0;
-Q.demlib_resign = 0;
+Q.libertarian_resign = 0;
 Q.natpat_resign = 0;
-
-Q.ncf_c = '<strong><span style="color: #700000;">NCF</span></strong>';
-Q.rsvp_c = '<strong><span style="color: #9B2233;">RSVP</span></strong>';
-Q.svp_c = '<strong><span style="color: #c00000;">SVP</span></strong>';
-Q.ldsp_c = '<strong><span style="color: #E4D00A;">LDSP</span></strong>';
-Q.alp_c = '<strong><span style="color: #50C878;">ALP</span></strong>';
-Q.efp_c = '<strong><span style="color: #F4A460;">EFP</span></strong>';
-Q.lpp_c = '<strong><span style="color: #FFCC00;">LPP</span></strong>';
-Q.npu_c = '<strong><span style="color: #BFC8CC;">NPU</span></strong>;
-Q.vnp_c = '<strong><span style="color: #0047AB;">VNP</span>'</strong>;
 
 // crisis_urgency indicates how seriously the SPD is taking the economic crisis - scale from 0 to 10.
 Q.crisis_urgency = 0;
