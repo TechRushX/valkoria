@@ -20,7 +20,7 @@ if (Q.economic_growth) {
 
 Resources available: [+ resources +]
 
-<span style="color: #FFEA00 ;">**LDSP**</span> position: [? if spd_toleration : toleration ?][? if spd_in_government : in government - ?][? if spd_toleration == 0 and spd_in_government == 0 and spd_caretaker == 0 : opposition ?][? if spd_caretaker : caretaker government ?]
+<span style="color: #FFD700;">**LDSP**</span> position: [? if spd_toleration : toleration ?][? if spd_in_government : in government - ?][? if spd_toleration == 0 and spd_in_government == 0 and spd_caretaker == 0 : opposition ?][? if spd_caretaker : caretaker government ?]
 [? if in_weimar_coalition and spd_in_government: Weimar Coalition ?][? if in_grand_coalition and spd_in_government: Grand Coalition ?][? if in_popular_front and spd_in_government: Popular Front ?][? if in_left_front and spd_in_government: Left Front ?][? if in_spd_majority and spd_in_government: SPD majority ?][? if in_minority_government and spd_in_government: minority government ?][? if in_emergency_government and spd_in_government: emergency government ?]
 
 [? if spd_in_government and not in_spd_majority and not in_left_front : Coalition dissent: [+ coalition_dissent : coalition_dissent +] ?]
@@ -158,17 +158,17 @@ Q.socialism_disp = Math.round(Q.socialism);
 
 (if the election were to be held now):
 
-<span style="color: #FFEA00 ;">**LDSP**</span>: [+ ldsp_votes +]%
+<span style="color: #FFD700;">**LDSP**</span>: [+ ldsp_votes +]%
 
-<span style="color: #880808 ;">**NCF**</span>: [+ ncf_votes +]%
+<span style="color: #880808;">**NCF**</span>: [+ ncf_votes +]%
 
-<span style="color: #D22B2B ;">**RSVP**</span>: [+ rsvp_votes +]%
+<span style="color: #D22B2B;">**RSVP**</span>: [+ rsvp_votes +]%
 
 <span style="color: #c00000;">**SVP**</span>: [+ svp_votes +]%
 
 <span style="color: #50C878;">**ALP**</span>: [+ alp_votes +]%
 
-<span style="color: #F28C28 ;">**EFP**</span>: [+ efp_votes +]%
+<span style="color: #F28C28;">**EFP**</span>: [+ efp_votes +]%
 
 <span style="color: #FCF55F;">**LPP**</span>: [+ lpp_votes +]%
 
