@@ -235,6 +235,7 @@ Q.old_middle_alp = 25;
 Q.old_middle_efp = 25;
 Q.old_middle_lpp = 25;
 Q.old_middle_npu = 10;
+Q.old_middle_vnp = 0;
 Q.old_middle_other = 10;
 
 Q.new_middle_ldsp = 5;
