@@ -541,10 +541,10 @@ table {
     fill: #880808;
 }
 .seat.rsvp {
-    fill: #D22B2B;
+    fill: #c00000;
 }
 .seat.svp {
-    fill: #c00000;
+    fill: #de4949;
 }
 .seat.ldsp {
     fill: #F4C430;
