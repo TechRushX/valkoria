@@ -185,10 +185,10 @@ on-departure: nazi_urgency = 1 if (nazi_urgency == 0 and nsdap_r >= 15)
 on-display: {!
 data = [
     {
-        "id": "kpd",
-        "legend": "KPD",
-        "name": "KPD",
-        "seats": Math.round(Q.kpd_r*5),
+        "id": "ncf",
+        "legend": "NCF",
+        "name": "NCF",
+        "seats": Math.round(Q.ncf_r*5),
     }
 ];
 if (Q.sapd_formed && Q.sapd_r) {
@@ -201,34 +201,40 @@ if (Q.sapd_formed && Q.sapd_r) {
 }
 data = data.concat([
     {
-        "id": "spd",
-        "legend": "SPD",
-        "name": "SPD",
-        "seats": Math.round(Q.spd_r*5),
+        "id": "rsvp",
+        "legend": "RSVP",
+        "name": "RSVP",
+        "seats": Math.round(Q.rsvp_r*5),
     },
     {
-        "id": "ddp",
-        "legend": Q.ddp_name,
-        "name": Q.ddp_name,
-        "seats": Math.round(Q.ddp_r*5),
+        "id": "svp",
+        "legend": "svp",
+        "name": "svp",
+        "seats": Math.round(Q.svp_r*5),
     },
     {
-        "id": "z",
-        "legend": "Center",
-        "name": "Center",
-        "seats": Math.round((Q.z_r - 3)*5),
+        "id": "ldsp",
+        "legend": "LDSP",
+        "name": "LDSP",
+        "seats": Math.round(Q.ldsp_r*5),
     },
     {
-        "id": "bvp",
-        "legend": "BVP",
-        "name": "BVP",
-        "seats": Math.round(3*5),
+        "id": "alp",
+        "legend": "ALP",
+        "name": "ALP",
+        "seats": Math.round(Q.alp_r*5),
     },
     {
-        "id": "dvp",
-        "legend": "DVP",
-        "name": "DVP",
-        "seats": Math.round(Q.dvp_r*5),
+        "id": "efp",
+        "legend": "EFP",
+        "name": "EFP",
+        "seats": Math.round(Q.efp_r*5),
+    },
+    {
+        "id": "lpp",
+        "legend": "LPP",
+        "name": "LPP",
+        "seats": Math.round(Q.lpp_r*5),
     },
     {
         "id": "other",
@@ -237,16 +243,16 @@ data = data.concat([
         "seats": Math.round(Q.other_r*5),
     },
     {
-        "id": "dnvp",
-        "legend": "DNVP",
-        "name": "DNVP",
-        "seats": Math.round(Q.dnvp_r*5),
+        "id": "npu",
+        "legend": "NPU",
+        "name": "NPU",
+        "seats": Math.round(Q.npu_r*5),
     },
     {
-        "id": "nsdap",
-        "legend": "NSDAP",
-        "name": "NSDAP",
-        "seats": Math.round(Q.nsdap_r*5),
+        "id": "vnp",
+        "legend": "VNP",
+        "name": "VNP",
+        "seats": Math.round(Q.vnp_r*5),
     },
 ]);
 
