@@ -16,13 +16,13 @@ function addMonths(date, months) {
 d3.linegraph = function(noTicks, noDots, parties, partyColors, partyNames, dataMax, dataMin, additionalMonths) {
     /* params */
     if (!parties) {
-        parties = ['spd', 'kpd', 'ddp', 'z', 'dvp', 'dnvp', 'nsdap', 'other'];
+        parties = ['ldsp', 'ncf', 'rsvp', 'svp', 'alp', 'efp', 'lpp', 'npu', 'vnp', 'other'];
     }
     if (!partyColors) {
-        partyColors = {'spd': '#E3000F', 'kpd': '#8B0000', 'ddp': '#DCCA4A', 'z': '#000', 'dvp': '#D5AC27', 'dnvp': '#3f7bc1', 'nsdap': '#954B00', 'other': '#a0a0a0'};
+        partyColors = {'ldsp': '#F4C430', 'ncf': '#880808', 'rsvp': '#D22B2B', 'svp': '#c00000', 'alp': '#228B22', 'efp': '#F28C28', 'lpp': '#D3C24D', 'npu': '#B2BEB5', 'vnp': '#0047AB', 'other': '#a0a0a0'};
     }
     if (!partyNames) {
-        partyNames = {'spd': 'SPD', 'kpd': 'KPD', 'ddp': 'DDP', 'z': 'Z + BVP', 'dvp': 'DVP', 'dnvp': 'DNVP', 'nsdap': 'NSDAP', 'other': 'Others'};
+        partyNames = {'ldsp': 'LDSP', 'ncf': 'NCF', 'rsvp': 'RSVP', 'svp': 'SVP', 'alp': 'ALP', 'efp': 'EFP', 'lpp': 'LPP', 'npu': 'NPU', 'vnp': 'VNP', 'other': 'Others'};
     }
     if (!additionalMonths) {
         additionalMonths = 10;
