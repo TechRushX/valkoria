@@ -281,25 +281,27 @@ go-to: coalition_menu
 
 {!<table>!} 
 {!<tr><td>Party</td><td>Vote share</td><td>% Change</td></tr>!}
-{!<tr><td><div class="box" style='background-color:#E3000F; outline: 2px; outline-style: solid;'> </div> !} **SPD:** {!</td><td>!} **[+ spd_r +]%** {!</td><td>!} **[+ str_change_spd +]** {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#F4C430; outline: 2px; outline-style: solid;'> </div> !} **LDSP:** {!</td><td>!} **[+ ldsp_r +]%** {!</td><td>!} **[+ str_change_ldsp +]** {!</td></tr>!}
 
 [? if sapd_formed : {!<tr><td><div class="box" style='background-color:#C40000'> </div> !}SAPD: {!</td><td>!} [+ sapd_r +]% {!</td><td>!} [+ str_change_sapd +] {!</td></tr>!} ?]
 
-{!<tr><td><div class="box" style='background-color:#8B0000'> </div> !}KPD: {!</td><td>!} [+ kpd_r +]% {!</td><td>!} [+ str_change_kpd +] {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#880808'> </div> !} NCF: {!</td><td>!} [+ ncf_r +]% {!</td><td>!} [+ str_change_ncf +] {!</td></tr>!}
 
-{!<tr><td><div class="box" style='background-color:#DCCA4A'> </div> !} [+ ddp_name +]: {!</td><td>!} [+ ddp_r +]% {!</td><td>!} [+ str_change_ddp +] {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#D22B2B'> </div> !} RSVP: {!</td><td>!} [+ rsvp_r +]% {!</td><td>!} [+ str_change_rsvp +] {!</td></tr>!}
 
-{!<tr><td><div class="box" style='background-color:#000'> </div> !} Z: {!</td><td>!} [+ z_minus_bvp_r +]% {!</td><td>!} [+ str_change_z +] {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#c00000'> </div> !} SVP: {!</td><td>!} [+ svp_r +]% {!</td><td>!} [+ str_change_svp +] {!</td></tr>!}
 
-{!<tr><td><div class="box" style='background-color:#69A2BE'> </div> !} BVP: {!</td><td>!} 3% {!</td><td>!} 0 {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#228B22'> </div> !} ALP: {!</td><td>!} [+ alp_r +]% {!</td><td>!} [+ str_change_alp +] {!</td></tr>!}
 
-{!<tr><td><div class="box" style='background-color:#D5AC27'> </div> !} DVP: {!</td><td>!} [+ dvp_r +]% {!</td><td>!} [+ str_change_dvp +] {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#F28C28'> </div> !} EFP: {!</td><td>!} [+ efp_r +]% {!</td><td>!} [+ str_change_efp +] {!</td></tr>!}
  
 {!<tr><td><div class="box" style='background-color:#a0a0a0'> </div> !} Others: {!</td><td>!} [+ other_r +] % {!</td><td>!} [+ str_change_other +] {!</td></tr>!}
 
-{!<tr><td><div class="box" style='background-color:#3f7bc1'> </div> !} DNVP: {!</td><td>!} [+ dnvp_r +]% {!</td><td>!} [+ str_change_dnvp +] {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#D3C24D'> </div> !} LPP: {!</td><td>!} [+ lpp_r +]% {!</td><td>!} [+ str_change_lpp +] {!</td></tr>!}
 
-{!<tr><td><div class="box" style='background-color:#954B00'> </div> !} NSDAP: {!</td><td>!} [+ nsdap_r +]% {!</td><td>!} [+ str_change_nsdap +] {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color:#B2BEB5'> </div> !} NPU: {!</td><td>!} [+ npu_r +]% {!</td><td>!} [+ str_change_npu +] {!</td></tr>!}
+
+{!<tr><td><div class="box" style='background-color:#0047AB'> </div> !} VNP: {!</td><td>!} [+ vnp_r +]% {!</td><td>!} [+ str_change_vnp +] {!</td></tr>!}
 {!</table>!}
 
 **Potential coalitions:**
