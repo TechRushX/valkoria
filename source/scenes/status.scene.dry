@@ -162,9 +162,9 @@ Q.socialism_disp = Math.round(Q.socialism);
 
 <span style="color: #880808;">**NCF**</span>: [+ ncf_votes +]%
 
-<span style="color: #D22B2B;">**RSVP**</span>: [+ rsvp_votes +]%
+<span style="color: #c00000;">**RSVP**</span>: [+ rsvp_votes +]%
 
-<span style="color: #c00000;">**SVP**</span>: [+ svp_votes +]%
+<span style="color: #de4949;">**SVP**</span>: [+ svp_votes +]%
 
 <span style="color: #228B22;">**ALP**</span>: [+ alp_votes +]%
 
