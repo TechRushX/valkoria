@@ -537,37 +537,37 @@ table {
 }
 
 /* Styles for parties */
-.seat.kpd {
-    fill: #8B0000;
+.seat.ncf {
+    fill: #880808;
 }
-.seat.spd {
-    fill: #E3000F;
+.seat.rsvp {
+    fill: #D22B2B;
+}
+.seat.svp {
+    fill: #c00000;
+}
+.seat.ldsp {
+    fill: #F4C430;
     stroke: var(--border-color);
     stroke-width: 1.5px;
 }
-.seat.ddp {
-    fill: #DCCA4A;
+.seat.alp {
+    fill: #228B22;
 }
-.seat.z {
-    fill: #000;
+.seat.efp {
+    fill: #F28C28;
 }
-.seat.bvp {
-    fill: #69A2BE;
+.seat.lpp {
+    fill: #D3C24D;
 }
-.seat.dvp {
-    fill: #D5AC27;
+.seat.npu {
+    fill: #B2BEB5;
+}
+.seat.vnp {
+    fill: #0047AB;
 }
 .seat.other {
     fill: #909090;
-}
-.seat.dnvp {
-    fill: #3F7BC1;
-}
-.seat.nsdap {
-    fill: #954B00;
-}
-.seat.sapd {
-    fill: #C40000;
 }
 
 .tooltip-text {
