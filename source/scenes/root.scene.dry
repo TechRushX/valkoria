@@ -46,21 +46,21 @@ Q.dissent = 0.05;
 Q.dissent_percent = 5;
 
 // factions
-Q.factions = ['progressive', 'republican', 'libertarian', 'natpat'];
+Q.factions = ['progressive', 'republican', 'business', 'natpat'];
 // should this be normalized to 100%?
 Q.progressive_strength = 15;
 Q.progressive_dissent = 20;
 Q.republican_strength = 30;
 Q.republican_dissent = 0;
-Q.libertarian_strength = 25;
-Q.libertarian_dissent = 5;
+Q.business_strength = 25;
+Q.business_dissent = 5;
 Q.natpat_strength = 25;
 Q.natpat_dissent = 5;
 
 // secret events...
 Q.progressives_resign = 0;
 Q.republicans_resign = 0;
-Q.libertarian_resign = 0;
+Q.business_resign = 0;
 Q.natpat_resign = 0;
 
 // crisis_urgency indicates how seriously the SPD is taking the economic crisis - scale from 0 to 10.
