@@ -76,74 +76,78 @@ Economic growth: [+ economic_growth_2 +]%
 = Inter-party Relations
 
 
-{!<span class="tooltip-text" title="Center Party">Z</span>!}: [+ z_relation : relationships +]
+{!<span class="tooltip-text" title="National Communist Front" style="color: #880808;">**NCF**</span>!}: [+ ncf_relation : relationships +]
 
-{!<span class="tooltip-text" title="German Democratic Party">!}[? if not ddp_name: DDP?][? if ddp_name != 0 : [+ ddp_name +]?]{!</span>!}: [+ ddp_relation : relationships +]
+{!<span class="tooltip-text" title="Revolutionary Socialist Valkorian Party" style="color: #c00000;">**RSVP**</span>!}: [+ rsvp_relation : relationships +]
 
-{!<span class="tooltip-text" title="German People's Party">DVP</span>!}: [+ dvp_relation : relationships +]
+{!<span class="tooltip-text" title="Socialist Valkorian Party"style="color: #de4949;">**SVP**</span>!}: [+ svp_relation : relationships +]
 
-{!<span class="tooltip-text" title="Communist Party of Germany">KPD</span>!}: [+ kpd_relation : relationships +]
+{!<span class="tooltip-text" title="Agrarian League Party" style="color: #228B22;">**ALP**</span>!}: [+ alp_relation : relationships +]
 
-{!<span class="tooltip-text" title="German National People's Party">DNVP</span>!}: [+ dnvp_relation : relationships +]
+{!<span class="tooltip-text" title="Euskati Free Party" style="color: #F28C28;">**EFP**</span>!}: [+ efp_relation : relationships +]
 
-{!<span class="tooltip-text" title="National-Socialist German Worker's Party (Nazis)">NSDAP</span>!}: [+ nsdap_relation : relationships +]
+{!<span class="tooltip-text" title="Liberal Popular Party" style="color: #D3C24D;">**LPP**</span>!}: [+ lpp_relation : relationships +]
 
-= Internal Factions of the SPD
+{!<span class="tooltip-text" title="National Pestrian Union" style="color: #B2BEB5;">**NPU**</span>!}: [+ npu_relation : relationships +]
 
-{!<span class="tooltip-text" title="The Left is interested in radical, transformative policies and cooperation with the KPD.">Left</span>!} strength: [+ left_strength : strength +], dissent: [+ left_dissent : dissent +]
+{!<span class="tooltip-text" title="Valkorian National Party" style="color: #0047AB;">**VNP**</span>!}: [+ vnp_relation : relationships +]
 
-{!<span class="tooltip-text" title="The Center is a faction of Center Marxists, between reform and revolution.">Center</span>!} strength: [+ center_strength : strength +], dissent: [+ center_dissent : dissent +]
+= Internal Factions of the LDSP
 
-{!<span class="tooltip-text" title="Labor's goal is economic reform and benefits for organized workers.">Labor</span>!} strength: [+ labor_strength : strength +], dissent: [+ labor_dissent : dissent +]
+{!<span class="tooltip-text" title="The Progressives are interested in developing welfare, worker rights and cooperation with the SVP.">Progressive</span>!} strength: [+ progressive_strength : strength +], dissent: [+ progressive_dissent : dissent +]
 
-{!<span class="tooltip-text" title="Reformists are pragmatic participants in government, and seek to expand the welfare state and defend democracy.">Reformist</span>!} strength: [+ reformist_strength : strength +], dissent: [+ reformist_dissent : dissent +]
+{!<span class="tooltip-text" title="The Republicans are the main advocates for the defense of the republic, especially via pragmatic cooperation.">Republican</span>!} strength: [+ republican_strength : strength +], dissent: [+ republican_dissent : dissent +]
+
+{!<span class="tooltip-text" title="Our Business wing is mainly interested in expanding its wealth via beneficial policies.">Business</span>!} strength: [+ business_strength : strength +], dissent: [+ business_dissent : dissent +]
+
+{!<span class="tooltip-text" title="The National Patriots push for an authoritarian and ultranationalist character for the Republic.">National Patriot</span>!} strength: [+ natpat_strength : strength +], dissent: [+ natpat_dissent : dissent +]
 
 [? if neorevisionism > 0 : Neorevisionist strength: [+ neorevisionist_strength : strength +], dissent: [+ neorevisionist_dissent : dissent +] ?]
 
 
 @paramilitaries
 on-arrival: {!
-if (Q.rb_strength) {
-    Q.rb_strength_2 = Q.rb_strength.toFixed(1);
+if (Q.rdl_strength) {
+    Q.rdl_strength_2 = Q.rdl_strength.toFixed(1);
 }
-if (Q.rfb_strength) {
-    Q.rfb_strength_2 = Q.rfb_strength.toFixed(1);
+if (Q.cfl_strength) {
+    Q.cfl_strength_2 = Q.cfl_strength.toFixed(1);
 }
-if (Q.sh_strength) {
-    Q.sh_strength_2 = Q.sh_strength.toFixed(1);
+if (Q.spf_strength) {
+    Q.spf_strength_2 = Q.spf_strength.toFixed(1);
 }
-if (Q.sa_strength) {
-    Q.sa_strength_2 = Q.sa_strength.toFixed(1);
+if (Q.ng_strength) {
+    Q.ng_strength_2 = Q.ng_strength.toFixed(1);
 }
 !}
 
 = Paramilitaries
 
-{!<span class="tooltip-text" title="The Reichsbanner Schwarz-Rot-Gold is a popular organization for defending democracy, mostly affiliated with the SPD.">Reichsbanner</span>!} Strength: [+ rb_strength_2 +] thousand
+{!<span class="tooltip-text" title="The Republican Defense League is a paramilitary aimed mostly with the defense of the Republic, directly affiliated with the LDSP.">RDL</span>!} Strength: [+ rdl_strength_2 +] thousand
 
-Reichsbanner Militarization: [+ rb_militancy : militancy +]
+RDL Militarization: [+ rdl_militancy : militancy +]
 
-{!<span class="tooltip-text" title="The RFB (Rotfrontkämpferbund) is a communist group associated with the KPD.">RFB</span>!} Strength: [+ rfb_strength_2 +] thousand
+{!<span class="tooltip-text" title="The Communist Front League is a communist organization associated with the NCF, but also partially the RSVP.">CFL</span>!} Strength: [+ cfl_strength_2 +] thousand
 
-RFB Militarization: [+ rfb_militancy : militancy +]
+CFL Militarization: [+ cfl_militancy : militancy +]
 
-{!<span class="tooltip-text" title="The Stahlhelm is a right-wing organization of war veterans associated with the DNVP.">Stahlhelm</span>!} Strength: [+ sh_strength_2 +] thousand
+{!<span class="tooltip-text" title="The Socialist Protection Front is a socialist paramilitary made by the SVP, although also containing members from the RSVP.">SPF</span>!} Strength: [+ spf_strength_2 +] thousand
 
-Stahlhelm Militarization: [+ sh_militancy : militancy +]
+SPF Militarization: [+ sh_militancy : militancy +]
 
-{!<span class="tooltip-text" title="The SA (Sturmabteilung) is the Nazi paramilitary.">SA</span>!} Strength: [+ sa_strength_2 +] thousand
+{!<span class="tooltip-text" title="The National Guard is a nationalist group affiliated mostly with the VNP.">National Guard</span>!} Strength: [+ ng_strength_2 +] thousand
 
-SA Militarization: [+ sa_militancy : militancy +]
+National Guard Militarization: [+ sa_militancy : militancy +]
 
 = Official military/paramilitaries
 
-Reichswehr: [+ reichswehr_strength +] thousand troops.
+Armed Forces: [+ military_strength +] thousand troops.
 
-Reichswehr Loyalty: [+ reichswehr_loyalty : loyalty +]
+Military Loyalty: [+ military_loyalty : loyalty +]
 
-Prussian police: [+ prussian_police_strength +] thousand members.
+Interior police: [+ interior_police_strength +] thousand members.
 
-Prussian police loyalty: [+ prussian_police_loyalty : loyalty +]
+Interior police loyalty: [+ interior_police_loyalty : loyalty +]
 
 [? if spd_in_government : Interior police loyalty: [+ interior_police_loyalty : loyalty +] ?]
 
@@ -178,6 +182,8 @@ Q.socialism_disp = Math.round(Q.socialism);
 
 Others: [+ other_votes +]%
 
+Support for the Republic: [+ pro_republic_disp +]%
+
 **Detailed results for each demographic**
 
 Workers: LDSP: [+ workers_ldsp_display +]%, NCF: [+ workers_ncf_display +]%, RSVP: [+ workers_rsvp_display +]%, SVP: [+ workers_svp_display +]%; ALP: [+ workers_alp_display +]%, EFP: [+ workers_efp_display +]%, NPU: [+ workers_npu_display +]%, LPP: [+ workers_npu_display +]%, VNP: [+ workers_vnp_display +]%, Others: [+ workers_other_display +]% [? if sapd_formed: SAPD: [+ workers_sapd_display +]% ?]
@@ -194,5 +200,3 @@ Unemployed: LDSP: [+ unemployed_ldsp_display +]%, NCF: [+ unemployed_ncf_display
 Euskati: LDSP: [+ euskati_ldsp_display +]%, NCF: [+ euskati_ncf_display +]%, RSVP: [+ euskati_rsvp_display +]%, SVP: [+ euskati_svp_display +]%; ALP: [+ euskati_alp_display +]%, EFP: [+ euskati_efp_display +]%, LPP: [+ euskati_lpp_display +]%, NPU: [+ euskati_npu_display +]%, VNP: [+ euskati_vnp_display +]%, Others: [+ euskati_other_display +]% [? if sapd_formed: SAPD: [+ euskati_sapd_display +]% ?]
 
 Pestrian: LDSP: [+ pestrian_ldsp_display +]%, NCF: [+ pestrian_ncf_display +]%, RSVP: [+ pestrian_rsvp_display +]%, SVP: [+ pestrian_svp_display +]%; ALP: [+ pestrian_alp_display +]%, EFP: [+ pestrian_efp_display +]%, LPP: [+ pestrian_lpp_display +]%, NPU: [+ pestrian_npu_display +]%, VNP: [+ pestrian_vnp_display +]%, Others: [+ pestrian_other_display +]% [? if sapd_formed: SAPD: [+ pestrian_sapd_display +]% ?]
-
-Support for the Republic: [+ pro_republic_disp +]%
