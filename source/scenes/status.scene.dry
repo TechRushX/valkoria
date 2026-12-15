@@ -123,7 +123,7 @@ if (Q.ng_strength) {
 
 = Paramilitaries
 
-{!<span class="tooltip-text" title="The Republican Defense League is a paramilitary aimed mostly with the defense of the Republic, directly affiliated with the LDSP.">RDL</span>!} Strength: [+ rdl_strength_2 +] thousand
+{!<span class="tooltip-text" title="The Republican Defense League is a paramilitary aimed with the defense of the Republic, directly affiliated with the LDSP.">RDL</span>!} Strength: [+ rdl_strength_2 +] thousand
 
 RDL Militarization: [+ rdl_militancy : militancy +]
 
