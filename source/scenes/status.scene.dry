@@ -131,7 +131,7 @@ RDL Militarization: [+ rdl_militancy : militancy +]
 
 CFL Militarization: [+ cfl_militancy : militancy +]
 
-{!<span class="tooltip-text" title="The Socialist Protection Front is a socialist paramilitary made by the SVP, although also containing members from the RSVP.">SPF</span>!} Strength: [+ spf_strength_2 +] thousand
+{!<span class="tooltip-text" title="The Socialist Protection Front is a socialist paramilitary created by the SVP, although also containing members from the RSVP.">SPF</span>!} Strength: [+ spf_strength_2 +] thousand
 
 SPF Militarization: [+ sh_militancy : militancy +]
 
