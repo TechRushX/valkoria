@@ -76,21 +76,21 @@ Economic growth: [+ economic_growth_2 +]%
 = Inter-party Relations
 
 
-{!<span class="tooltip-text" title="National Communist Front" style="color: #880808;">**NCF**</span>!}: [+ ncf_relation : relationships +]
+<span class="tooltip-text" title="National Communist Front" style="color: #880808;">**NCF**</span>: [+ ncf_relation : relationships +]
 
-{!<span class="tooltip-text" title="Revolutionary Socialist Valkorian Party" style="color: #c00000;">**RSVP**</span>!}: [+ rsvp_relation : relationships +]
+<span class="tooltip-text" title="Revolutionary Socialist Valkorian Party" style="color: #c00000;">**RSVP**</span>: [+ rsvp_relation : relationships +]
 
-{!<span class="tooltip-text" title="Socialist Valkorian Party"style="color: #de4949;">**SVP**</span>!}: [+ svp_relation : relationships +]
+<span class="tooltip-text" title="Socialist Valkorian Party"style="color: #de4949;">**SVP**</span>: [+ svp_relation : relationships +]
 
-{!<span class="tooltip-text" title="Agrarian League Party" style="color: #228B22;">**ALP**</span>!}: [+ alp_relation : relationships +]
+<span class="tooltip-text" title="Agrarian League Party" style="color: #228B22;">**ALP**</span>: [+ alp_relation : relationships +]
 
-{!<span class="tooltip-text" title="Euskati Free Party" style="color: #F28C28;">**EFP**</span>!}: [+ efp_relation : relationships +]
+<span class="tooltip-text" title="Euskati Free Party" style="color: #F28C28;">**EFP**</span>: [+ efp_relation : relationships +]
 
-{!<span class="tooltip-text" title="Liberal Popular Party" style="color: #D3C24D;">**LPP**</span>!}: [+ lpp_relation : relationships +]
+<span class="tooltip-text" title="Liberal Popular Party" style="color: #D3C24D;">**LPP**</span>: [+ lpp_relation : relationships +]
 
-{!<span class="tooltip-text" title="National Pestrian Union" style="color: #B2BEB5;">**NPU**</span>!}: [+ npu_relation : relationships +]
+<span class="tooltip-text" title="National Pestrian Union" style="color: #B2BEB5;">**NPU**</span>: [+ npu_relation : relationships +]
 
-{!<span class="tooltip-text" title="Valkorian National Party" style="color: #0047AB;">**VNP**</span>!}: [+ vnp_relation : relationships +]
+<span class="tooltip-text" title="Valkorian National Party" style="color: #0047AB;">**VNP**</span>: [+ vnp_relation : relationships +]
 
 = Internal Factions of the LDSP
 
