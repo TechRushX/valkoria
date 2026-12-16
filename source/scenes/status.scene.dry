@@ -133,11 +133,11 @@ CFL Militarization: [+ cfl_militancy : militancy +]
 
 {!<span class="tooltip-text" title="The Socialist Protection Front is a socialist paramilitary created by the SVP, although also containing members from the RSVP.">SPF</span>!} Strength: [+ spf_strength_2 +] thousand
 
-SPF Militarization: [+ sh_militancy : militancy +]
+SPF Militarization: [+ spf_militancy : militancy +]
 
 {!<span class="tooltip-text" title="The National Guard is a nationalist group affiliated mostly with the VNP.">National Guard</span>!} Strength: [+ ng_strength_2 +] thousand
 
-National Guard Militarization: [+ sa_militancy : militancy +]
+National Guard Militarization: [+ ng_militancy : militancy +]
 
 = Official military/paramilitaries
 
