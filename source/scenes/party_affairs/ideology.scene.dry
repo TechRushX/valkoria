@@ -29,7 +29,7 @@ if (Q.ideology && Q.ideology != "progressive") {
 go-to: changed if changed = 1
 on-departure: ideology = "progressive"; progressive_strength += 10; progressive_dissent -= 5; npu_relation -= 3; lpp_relation -= 5; svp_relation += 3; ldsp_workers += 2
 
-The progressive wing of our party supports strong labor rights and increasing taxes on the wealth, along with promoting cooperation with the <span style="color: #de4949;">**SVP**</span>.
+The progressive wing of our party, also consisting of our worker unions, supports strong labor rights and increasing taxes on the wealth, along with promoting cooperation with the <span style="color: #de4949;">**SVP**</span>.
 
 @republicans
 on-arrival: {!
@@ -40,7 +40,7 @@ if (Q.ideology && Q.ideology != "republican") {
 go-to: changed if changed = 1
 on-departure: ideology = "republican"; republican_strength += 10; republican_dissent -= 10; alp_relation += 3; ldsp_rural += 2
 
-The Republicans support cooperation with all willing forces in order to preserve our Republic. They also have a strong agrarian character, holding deep ties to the <span style="color: #228B22;">**ALP**</span> and hosting several farmers' associations.
+The Republicans support cooperation with all willing forces in order to preserve our Republic. They also have a strong agrarian character, holding deep ties to the <span style="color: #228B22;">**ALP**</span> and hosting several farmers' associations and unions.
 
 @business
 on-arrival: {!
@@ -51,7 +51,7 @@ if (Q.ideology && Q.ideology != "business") {
 go-to: changed if changed = 1
 on-departure: ideology = "business"; business_strength += 10; business_dissent -= 5; svp_relation -= 3; lpp_relation += 3; ldsp_new_middle += 1; ldsp_old_middle += 1
 
-The busisenss wing of our party advocates for lower taxes on corporations, deregulation and weakening of labor unions. They also form the base of our industrialist support.
+The busisenss wing of our party advocates for lower taxes on corporations, deregulation and weakening of labor unions. They also form the base of our industrialist support, and represent our civil servant unions.
 
 @nationalist
 on-arrival: {!
