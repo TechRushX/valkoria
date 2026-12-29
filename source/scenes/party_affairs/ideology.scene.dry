@@ -51,7 +51,7 @@ if (Q.ideology && Q.ideology != "business") {
 go-to: changed if changed = 1
 on-departure: ideology = "business"; business_strength += 10; business_dissent -= 5; svp_relation -= 3; lpp_relation += 3; ldsp_new_middle += 1; ldsp_old_middle += 1
 
-The busisenss wing of our party advocates for lower taxes on corporations, deregulation of the workweek and weakening of labor unions. They also form the base of our industrialist support.
+The busisenss wing of our party advocates for lower taxes on corporations, deregulation and weakening of labor unions. They also form the base of our industrialist support.
 
 @nationalist
 on-arrival: {!
@@ -62,7 +62,7 @@ if (Q.ideology && Q.ideology != "nationalist") {
 go-to: changed if changed = 1
 on-departure: ideology = "nationalist"; natpat_strength += 10; natpat_dissent -= 5; vnp_relation += 3; lpp_relation += 3; svp_relation -= 8; ldsp_old_middle += 2
 
-The National Patriots represent the most right-wing current inside the <span style="color: #F4C430;">**LDSP**</span>. They wish for a nationalit chatacter of the Republic, along with strenghthening executive power and a hardline foreign policy. They hold strong ties to the <span style="color: #0047AB;">**VNP**</span><span style="color: #0047AB;">**VNP**</span>, which are their preferred coalition partner.
+The National Patriots represent the most right-wing current inside the <span style="color: #F4C430;">**LDSP**</span>. They wish for a nationaliSt chatacter of the Republic, along with strenghthening executive power and a hardline foreign policy. They hold strong ties to the <span style="color: #0047AB;">**VNP**</span>, which are their preferred coalition partner.
 
 @changed
 on-arrival: progressive_dissent += 5; republican_dissent += 5; business_dissent += 5; natpat_dissent += 5
