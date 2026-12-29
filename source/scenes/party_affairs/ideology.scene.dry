@@ -31,7 +31,7 @@ on-departure: ideology = "progressive"; progressive_strength += 10; progressive_
 
 The progressive wing of our party supports storng labor rights and increasing taxes on the wealth, along with promoting cooperation with the <span style="color: #de4949;">**SVP**</span>.
 
-@republican
+@republicans
 on-arrival: {!
 if (Q.ideology && Q.ideology != "republican") {
     Q.changed = 1;
