@@ -10,61 +10,61 @@ max-visits: 3
 
 = Questions of Ideology
 
-The SPD is torn between many different ideological currents. What should be our primary ideological guidance for now?
+The <span style="color: #F4C430;">**LDSP**</span> is torn between many different ideological currents. What should be our primary ideological guidance for now?
 
 [? if ideology != 0 : We have previously chosen a [+ ideology +] ideology. Changing it will likely have drawbacks. ?]
 
-- @class_struggle: Class struggle and preparing the proletariat for the revolution are our primary goals.
-- @centrist: The Center Marxism of Karl Kautsky remains the best way to resolve our internal contradictions.
-- @labor: We should work with the trade unions to improve the lives of workers.
-- @reform: Following Eduard Bernstein, we should work for ethical socialism, strengthen democracy, and expand the party's electorate.
+- @fair_society: An equitable, fair society with strong worker rights is what we strive for.
+- @republicans: The Republicans and their pragmatism will guide us to victory.
+- @business: We should stregnthen the middle class and advance the interests of business.
+- @nationalist: Nationalism and a strong executive should be the pillars of our Republic.
 - @easy_discard
 
-@class_struggle
+@fair_society
 on-arrival: {!
-if (Q.ideology && Q.ideology != "left") {
+if (Q.ideology && Q.ideology != "progressive") {
     Q.changed = 1;
 }
 !}
 go-to: changed if changed = 1
-on-departure: ideology = "left"; left_strength += 10; communist_coalition += 1; left_dissent -= 5; z_relation -= 3; dvp_relation -= 5; nationalization_support += 1; kpd_relation += 3
+on-departure: ideology = "progressive"; progressive_strength += 10; progressive_dissent -= 5; npu_relation -= 3; lpp_relation -= 5; svp_relation += 3; ldsp_workers += 2
 
-The radical left of the party supports a course of class struggle, and potentially a reconcilliation with the Communists.
+The progressive wing of our party supports storng labor rights and increasing taxes on the wealth, along with promoting cooperation with the <span style="color: #de4949;">**SVP**</span>.
 
-@centrist
+@republican
 on-arrival: {!
-if (Q.ideology && Q.ideology != "centrist") {
+if (Q.ideology && Q.ideology != "republican") {
     Q.changed = 1;
 }
 !}
 go-to: changed if changed = 1
-on-departure: ideology = "centrist"; center_strength += 10; center_dissent -= 10; left_dissent -= 5; reformist_dissent -= 5
+on-departure: ideology = "republican"; republican_strength += 10; republican_dissent -= 10; alp_relation += 3; ldsp_rural += 2
 
-The Center Marxists, represented by Kautsky and Hilferding, support a middle course of preparing for revolution while building up the consciousness of the working class.
+The Republicans support cooperation with all willing forces in order to preserve our Republic. They also have a strong agrarian character, holding deep ties to the <span style="color: #228B22;">**ALP**</span> and hosting several farmers' associations.
 
-@labor
+@business
 on-arrival: {!
-if (Q.ideology && Q.ideology != "labor") {
+if (Q.ideology && Q.ideology != "business") {
     Q.changed = 1;
 }
 !}
 go-to: changed if changed = 1
-on-departure: ideology = "labor"; labor_strength += 10; wtb_support += 1; labor_dissent -= 5; kpd_relation -= 3
+on-departure: ideology = "business"; business_strength += 10; business_dissent -= 5; svp_relation -= 3; lpp_relation += 3; ldsp_new_middle += 1; ldsp_old_middle += 1
 
-The labor wing of the party supports continued particpation in government in order to provide benefits to the workers, and the creation of public works programs for employment.
+The busisenss wing of our party advocates for lower taxes on corporations, deregulation of the workweek and weakening of labor unions. They also form the base of our industrialist support.
 
-@reform
+@nationalist
 on-arrival: {!
-if (Q.ideology && Q.ideology != "reformist") {
+if (Q.ideology && Q.ideology != "nationalist") {
     Q.changed = 1;
 }
 !}
 go-to: changed if changed = 1
-on-departure: ideology = "reformist"; reformist_strength += 10; democratization += 1; reformist_dissent -= 5; z_relation += 5; dvp_relation += 5; kpd_relation -= 8; moderate_plan_support += 1
+on-departure: ideology = "nationalist"; natpat_strength += 10; natpat_dissent -= 5; vnp_relation += 3; lpp_relation += 3; svp_relation -= 8; ldsp_old_middle += 2
 
-The reformist wing of the party seeks to preserve the Republic and the democratic system of government, and is most supportive of coalitions with the other pro-democracy parties.
+The National Patriots represent the most right-wing current inside the <span style="color: #F4C430;">**LDSP**</span>. They wish for a nationalit chatacter of the Republic, along with strenghthening executive power and a hardline foreign policy. They hold strong ties to the <span style="color: #0047AB;">**VNP**</span><span style="color: #0047AB;">**VNP**</span>, which are their preferred coalition partner.
 
 @changed
-on-arrival: left_dissent += 5; center_dissent += 5; labor_dissent += 5; reformist_dissent += 5
+on-arrival: progressive_dissent += 5; republican_dissent += 5; business_dissent += 5; natpat_dissent += 5
 
 We have changed ideologies. Many in the party feel unmoored.
