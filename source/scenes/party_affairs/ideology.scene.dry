@@ -29,7 +29,7 @@ if (Q.ideology && Q.ideology != "progressive") {
 go-to: changed if changed = 1
 on-departure: ideology = "progressive"; progressive_strength += 10; progressive_dissent -= 5; npu_relation -= 3; lpp_relation -= 5; svp_relation += 3; ldsp_workers += 2
 
-The progressive wing of our party supports storng labor rights and increasing taxes on the wealth, along with promoting cooperation with the <span style="color: #de4949;">**SVP**</span>.
+The progressive wing of our party supports strong labor rights and increasing taxes on the wealth, along with promoting cooperation with the <span style="color: #de4949;">**SVP**</span>.
 
 @republicans
 on-arrival: {!
