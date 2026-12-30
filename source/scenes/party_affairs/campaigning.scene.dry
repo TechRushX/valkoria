@@ -17,7 +17,7 @@ Whether or not we are in an electoral campaign, the party is always trying to br
 - @rural: Rural workers and small farmers.
 - @unemployed: The unemployed.
 - @pestrians: Pestrians, who typically support the <span style="color: #B2BEB5;">**NPU**</span>.
-- @euskatis: Euskatis, which are mostly drawn to the <span style="color: #F28C28;">**EFP**</span>.
+- @euskatis: Euskatis, which are associated with the <span style="color: #F28C28;">**EFP**</span>.
 - @root: We either don't want to or cannot campaign right now.
 - @easy_discard
 
@@ -73,6 +73,6 @@ We have increased our campaigning among Pestrians.
 subtitle: -1 resources
 choose-if: resources >= 1
 unavailable-subtitle: Not enough resources.
-on-arrival: euskatis_ldsp += 6*(1-dissent); resources -= 1
+on-arrival: euskati_ldsp += 6*(1-dissent); resources -= 1
 
 We have increased our campaigning among Euskatis.
